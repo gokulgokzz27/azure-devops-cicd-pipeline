@@ -141,7 +141,7 @@ Summary of the Pipeline Workflow
 
 2. CI Pipeline : Triggers on each commit, building the application, running tests, and publishing artifacts.
 
-3. CD Pipeline : Deploys the latest build to the chosen Azure service (App Service or AKS) automatically.
+3. CD Pipeline : Deploys the latest build to the chosen Azure service (App Service or AKS) automatically
 
    
 
